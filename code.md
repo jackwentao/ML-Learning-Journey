@@ -1,10 +1,33 @@
-###1  https://leetcode.cn/problems/adjacent-increasing-subarrays-detection-i/
+### 1. Adjacent Increasing Subarrays Detection I
 
-class Solution {
+- **Problem Link**: [https://leetcode.cn/problems/adjacent-increasing-subarrays-detection-i/](https://leetcode.cn/problems/adjacent-increasing-subarrays-detection-i/)
 
+```cpp
+#include <vector>
+#include <algorithm>
+
+/**
+ * @brief Solves the "Adjacent Increasing Subarrays Detection I" problem.
+ *
+ * This class provides a solution to the LeetCode problem that involves
+ * detecting if a given array contains adjacent increasing subarrays of a
+ * specified length.
+ */
+class Solution1 {
 public:
-
-    bool hasIncreasingSubarrays(vector<int>& nums, int k) {
+    /**
+     * @brief Checks for the existence of adjacent increasing subarrays of length k.
+     *
+     * This method iterates through the array to determine if there are two
+     * consecutive, non-overlapping subarrays of length 'k' that are both
+     * strictly increasing.
+     *
+     * @param nums A reference to a vector of integers to be examined.
+     * @param k The required length of each increasing subarray.
+     * @return true if two adjacent increasing subarrays of length k are found,
+     *         false otherwise.
+     */
+    bool hasIncreasingSubarrays(std::vector<int>& nums, int k) {
         if(k == 1)
             return true;
         int a = 0;
@@ -29,14 +52,39 @@ public:
         return false;
     }
 };
+```
 
-###2  https://leetcode.cn/problems/adjacent-increasing-subarrays-detection-ii/
+### 2. Adjacent Increasing Subarrays Detection II
 
-class Solution {
+- **Problem Link**: [https://leetcode.cn/problems/adjacent-increasing-subarrays-detection-ii/](https://leetcode.cn/problems/adjacent-increasing-subarrays-detection-ii/)
 
+```cpp
+#include <vector>
+#include <algorithm>
+
+/**
+ * @brief Solves the "Adjacent Increasing Subarrays Detection II" problem.
+ *
+ * This class provides a solution to the LeetCode problem focused on finding
+ * the maximum length of an increasing subarray that can be formed by joining
+ * two adjacent increasing subarrays.
+ */
+class Solution2 {
 public:
-
-    int maxIncreasingSubarrays(vector<int>& nums) {
+    /**
+     * @brief Calculates the maximum length of two adjacent increasing subarrays.
+     *
+     * This method computes the lengths of increasing subarrays ending at each
+     * position and starting at each position. It then combines this information
+     * to find the maximum possible length of an increasing subarray formed by
+     * two adjacent ones.
+     *
+     * @param nums A reference to a vector of integers.
+     * @return The maximum length of an increasing subarray that can be formed by
+     *         concatenating two adjacent increasing subarrays. Returns 0 if the
+     *         input array has fewer than two elements.
+     */
+    int maxIncreasingSubarrays(std::vector<int>& nums) {
         int n = nums.size();
         if(n < 2)
             return 0;
@@ -66,3 +114,4 @@ public:
         return re;
     }
 };
+```
