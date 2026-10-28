@@ -1,5 +1,10 @@
-###1  https://leetcode.cn/problems/adjacent-increasing-subarrays-detection-i/
+# 算法练习
 
+## 1. 相邻递增子数组检测 I
+
+[LeetCode 题目](https://leetcode.cn/problems/adjacent-increasing-subarrays-detection-i/)
+
+```cpp
 class Solution {
 
 public:
@@ -29,9 +34,13 @@ public:
         return false;
     }
 };
+```
 
-###2  https://leetcode.cn/problems/adjacent-increasing-subarrays-detection-ii/
+## 2. 相邻递增子数组检测 II
 
+[LeetCode 题目](https://leetcode.cn/problems/adjacent-increasing-subarrays-detection-ii/)
+
+```cpp
 class Solution {
 
 public:
@@ -66,3 +75,4 @@ public:
         return re;
     }
 };
+```
